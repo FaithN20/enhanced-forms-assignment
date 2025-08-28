@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Rafiki Consultancy – Enhanced Content & Contact Form</title>
+  <meta name="description" content="Rafiki Consultancy, Nairobi Kenya – sample page demonstrating enriched content and a native HTML5 contact form.">
+</head>
+
+<body>
+  <header>
+    <h1>Rafiki Consultancy</h1>
+    <p>Nairobi, Kenya – Fast, Accessible & SEO-ready Web Solutions</p>
+
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Services -->
+    <section id="services">
+      <h2>How We Help</h2>
+      <ul>
+        <li>Accessibility & WCAG Audits</li>
+        <li>SEO Foundations & Metadata</li>
+        <li>Performance & Core Web Vitals</li>
+        <li>Semantic HTML5 Training</li>
+      </ul>
+    </section>
+
+    <!-- Media -->
+    <section>
+      <h2>Our Workspace</h2>
+      <p>[Image placeholder: Rafiki team collaborating in our Nairobi office]</p>
+
+      <audio controls>
+        <source src="https://actions.google.com/sounds/v1/ambiences/office.ogg" type="audio/ogg">
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+
+    <!-- Contact form -->
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form action="#" method="post" novalidate>
+        <fieldset>
+          <legend>Your Details</legend>
+
+          <label for="name">Full Name <span aria-hidden="true">*</span></label>
+          <input id="name" name="name" type="text" placeholder="Jane Doe" required minlength="2">
+
+          <label for="email">Email <span aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" placeholder="jane@example.com" required>
+
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" pattern="^\+?[0-9\s\-]{7,15}$" placeholder="+254 712 345 678">
+
+          <label for="budget">Budget Range</label>
+          <select id="budget" name="budget">
+            <option value="" disabled selected>Select range</option>
+            <option value="small">&lt; KES 100,000</option>
+            <option value="medium">KES 100,000 – 500,000</option>
+            <option value="large">&gt; KES 500,000</option>
+          </select>
+        </fieldset>
+
+        <fieldset>
+          <legend>Project Info</legend>
+
+          <label for="service">Service Needed</label>
+          <select id="service" name="service" required>
+            <option value="" disabled selected>Choose one</option>
+            <option>Accessibility Audit</option>
+            <option>SEO Foundations</option>
+            <option>Performance Tune-up</option>
+            <option>Training Workshop</option>
+          </select>
+
+          <label for="deadline">Preferred Deadline</label>
+          <input id="deadline" name="deadline" type="date" min="2025-06-01">
+
+          <label for="details">Project Details</label>
+          <textarea id="details" name="details" rows="4" placeholder="Tell us about your project…" maxlength="500"></textarea>
+        </fieldset>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Rafiki Consultancy, Nairobi, Kenya</p>
+  </footer>
+</body>
+</html>
